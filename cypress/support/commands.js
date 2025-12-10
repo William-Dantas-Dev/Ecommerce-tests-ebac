@@ -23,3 +23,22 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+import HomePage from '../pages/HomePage'
+import LoginPage from '../pages/LoginPage'
+import AccountPage from '../pages/AccountPage'
+import CreateAccountPage from '../pages/CreateAccountPage'
+
+Cypress.Commands.add('createAccount', () => {
+    const user = {
+        firstName: 'William',
+        lastName: 'Dantas',
+        phone: '11999999999',
+        email: `usuario${Date.now()}@teste.com`,
+        password: 'Teste@123'
+    }
+    HomePage.goToTab("Account")
+    LoginPage.goToRegister()
+    CreateAccountPage.fillForm(user)
+    CreateAccountPage.submit()
+});
