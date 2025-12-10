@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cypress / Test artifacts
+cypress/videos/
+cypress/screenshots/
+cypress/reports/
+
+# Mac / IDE / Editor files
+.DS_Store
+*.swp
+*.swo
+*.idea/
+*.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Optional npm cache
+.npm
